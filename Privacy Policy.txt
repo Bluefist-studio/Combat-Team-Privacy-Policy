@@ -1,0 +1,65 @@
+# Privacy Policy – Combat Team: Fire Support
+
+**Effective date:** December 14, 2026
+
+## 1. Introduction
+
+This Privacy Policy explains how Combat Team: Fire Support ("the Game") handles user information.
+
+The Game is designed to operate entirely offline and does not collect, store, or transmit personal information to the developer or any third party.
+
+## 2. Information Collection
+
+Combat Team: Fire Support does not:
+
+- Collect personal information.
+- Require user accounts or registration.
+- Collect location information.
+- Collect device identifiers for tracking.
+- Use advertising or analytics services.
+- Track player activity or behaviour.
+- Transmit gameplay information to external servers.
+
+## 3. Local Save Data
+
+The Game stores gameplay progress and save data locally on your device.
+
+This information is used solely to provide the game's functionality, including saving and loading game progress.
+
+Local save data is not transmitted to the developer or shared with third parties.
+
+You can remove local game data by clearing the application's storage through your device settings or by uninstalling the Game. Device-level backup services, if enabled, may be governed by your device manufacturer's or platform provider's policies.
+
+## 4. Third-Party Services
+
+The Game does not integrate third-party advertising, analytics, or user-tracking services.
+
+The Game does not share user information with third parties.
+
+Your device's operating system and app distribution platform may independently process information according to their own privacy policies.
+
+## 5. Data Security
+
+Because the Game does not collect or transmit personal information, the developer does not maintain a database of player information.
+
+Gameplay data remains on the user's device and is subject to the security protections provided by that device and its operating system.
+
+## 6. Children's Privacy
+
+The Game does not knowingly collect personal information from children or adults.
+
+Since no personal information is collected, no personal information belonging to children is stored or processed by the developer.
+
+## 7. Changes to This Privacy Policy
+
+This Privacy Policy may be updated if the Game's features or data practices change.
+
+Any updated version will be made available at the privacy policy's published web address.
+
+## 8. Contact
+
+If you have questions about this Privacy Policy, you can contact the developer at:
+
+**Developer:** [Your developer or studio name]  
+**Email:** [Your contact email]
+
